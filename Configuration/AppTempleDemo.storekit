@@ -1,0 +1,73 @@
+{
+  "identifier" : "5CA5520B",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "19.99",
+      "familyShareable" : false,
+      "internalID" : "34DEAC54",
+      "localizations" : [
+        { "description" : "Unlock the permanent purchase entitlement.", "displayName" : "Permanent unlock", "locale" : "en_US" },
+        { "description" : "一次购买，永久解锁对应权益。", "displayName" : "永久解锁", "locale" : "zh_Hans" }
+      ],
+      "productID" : "com.apptemple.demo.permanent",
+      "referenceName" : "Permanent unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "1A8169C7",
+      "localizations" : [
+        { "description" : "AppTemple Premium", "displayName" : "Premium", "locale" : "en_US" },
+        { "description" : "AppTemple 会员", "displayName" : "会员", "locale" : "zh_Hans" }
+      ],
+      "name" : "Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "5D594D82",
+          "introductoryOffer" : null,
+          "localizations" : [
+            { "description" : "Unlock Premium access with monthly renewal.", "displayName" : "Premium monthly", "locale" : "en_US" },
+            { "description" : "开通会员权益，每月自动续期。", "displayName" : "会员月订阅", "locale" : "zh_Hans" }
+          ],
+          "productID" : "com.apptemple.demo.premium.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Premium monthly",
+          "subscriptionGroupID" : "1A8169C7",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "39.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "AFF12B3E",
+          "introductoryOffer" : null,
+          "localizations" : [
+            { "description" : "Unlock Premium access with annual renewal.", "displayName" : "Premium yearly", "locale" : "en_US" },
+            { "description" : "开通会员权益，每年自动续期。", "displayName" : "会员年订阅", "locale" : "zh_Hans" }
+          ],
+          "productID" : "com.apptemple.demo.premium.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Premium yearly",
+          "subscriptionGroupID" : "1A8169C7",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : { "major" : 3, "minor" : 0 }
+}

@@ -1,0 +1,4 @@
+APP_TEMPLE_BUNDLE_ID = com.apptemple.template
+APP_TEMPLE_APP_GROUP = group.$(APP_TEMPLE_BUNDLE_ID)
+APP_TEMPLE_URL_SCHEME = apptemple
+APP_TEMPLE_ENTITLEMENTS = Configuration/AppTemple.entitlements
